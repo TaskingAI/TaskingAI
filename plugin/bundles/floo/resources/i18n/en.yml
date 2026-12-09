@@ -1,0 +1,7 @@
+bundle_name: "Floo"
+bundle_description: "Floo - build and run production web apps with your agent: hosting, Postgres, auth, scheduled jobs and storage, managed through MCP."
+credential_floo_key_description: "Floo API key for authentication. Use the FLOO_KEY from your Floo account. See https://getfloo.com/docs/guides/mcp"
+list_apps_output_result_name: "Result"
+list_apps_output_result_description: "The list of Floo apps, including deploy status, in json string"
+list_apps_name: "List apps"
+list_apps_description: "List the Floo apps for the authenticated account, including their deploy status"

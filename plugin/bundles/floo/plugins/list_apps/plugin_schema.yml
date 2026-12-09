@@ -1,0 +1,14 @@
+description: i18n:list_apps_description
+id: list_apps
+input_schema: {}
+name: i18n:list_apps_name
+output_schema:
+  result:
+    description: i18n:list_apps_output_result_description
+    name: i18n:list_apps_output_result_name
+    required: true
+    type: string
+test:
+  cases:
+  - input: {}
+  mode: schema
